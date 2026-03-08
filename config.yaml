@@ -1,0 +1,34 @@
+# Research Radar Configuration
+sources:
+  - name: "IEEE Software"
+    type: rss
+    url: "https://ieeexplore.ieee.org/rss/TOC52.XML"
+    keywords: []  # empty = all articles
+
+  - name: "ACM Queue"
+    type: rss
+    url: "https://queue.acm.org/rss/feeds/queuecontent.xml"
+    keywords: []
+
+  - name: "Communications of the ACM"
+    type: rss
+    url: "https://cacm.acm.org/feed/"
+    keywords: []
+
+  - name: "Reddit - r/programming"
+    type: rss
+    url: "https://www.reddit.com/r/programming/.rss"
+    keywords: ["software architecture", "distributed systems", "testing"]
+
+  - name: "Reddit - r/softwareengineering"
+    type: rss
+    url: "https://www.reddit.com/r/softwareengineering/.rss"
+    keywords: ["best practices", "design patterns"]
+
+# Output settings
+output:
+  dir: "output"
+  format: "ideas-{date}.md"
+
+# Search window (days)
+search_window_days: 7
