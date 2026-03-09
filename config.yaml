@@ -18,12 +18,63 @@ sources:
   - name: "Reddit - r/programming"
     type: rss
     url: "https://www.reddit.com/r/programming/.rss"
-    keywords: ["software architecture", "distributed systems", "testing"]
+    keywords: []
 
   - name: "Reddit - r/softwareengineering"
     type: rss
     url: "https://www.reddit.com/r/softwareengineering/.rss"
-    keywords: ["best practices", "design patterns"]
+    keywords: []
+  - name: "Reddit - r/vibecoding"
+    type: rss
+    url: "https://www.reddit.com/r/vibecoding/.rss"
+    keywords: []
+
+  # Security sources
+  - name: "The Hacker News"
+    type: rss
+    url: "https://feeds.feedburner.com/TheHackersNews"
+    keywords: []
+
+  - name: "Krebs on Security"
+    type: rss
+    url: "https://krebsonsecurity.com/feed/"
+    keywords: []
+
+  - name: "Schneier on Security"
+    type: rss
+    url: "https://www.schneier.com/feed/atom/"
+    keywords: []
+
+  - name: "CISA Alerts"
+    type: rss
+    url: "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+    keywords: []
+
+  - name: "Reddit - r/netsec"
+    type: rss
+    url: "https://www.reddit.com/r/netsec/.rss"
+    keywords: []
+
+  # Software Quality sources
+  - name: "Google Testing Blog"
+    type: rss
+    url: "https://testing.googleblog.com/feeds/posts/default?alt=rss"
+    keywords: []
+
+  - name: "Ministry of Testing"
+    type: rss
+    url: "https://feeds.feedburner.com/mottestingfeeds"
+    keywords: []
+
+  - name: "SRE Weekly"
+    type: rss
+    url: "https://sreweekly.com/feed"
+    keywords: []
+
+  - name: "Reddit - r/QualityAssurance"
+    type: rss
+    url: "https://www.reddit.com/r/QualityAssurance/.rss"
+    keywords: []
 
 # Output settings
 output:
